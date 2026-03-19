@@ -1,0 +1,11 @@
+.env
+.vscode/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+dist/
+build/
+downloads/
+structure.txt
+treegen.py
